@@ -1,28 +1,80 @@
-# AS Spark Downloads
+<div align="center">
+  <h1>🚀 AS Spark Downloads Center</h1>
+  <p><strong>المركز الرسمي لتحميل تطبيقات وألعاب منصة AS Spark للأندرويد والويندوز</strong></p>
+  <p>Official Hub for AS Spark Applications & Games (Android & Windows)</p>
 
-[![Website](https://img.shields.io/badge/Website-as--spark1.web.app-blue?style=flat-square)](https://as-spark1.web.app)
-[![Release](https://img.shields.io/github/v/release/ahmedsaad2010/AS-Spark-Downloads?style=flat-square)](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases)
-[![License](https://img.shields.io/github/license/ahmedsaad2010/AS-Spark-Downloads?style=flat-square)](LICENSE)
-
-Official download repository for **AS Spark**, created and developed by **Ahmed Saad**, hosting light games, apps, and tools for direct download.
-
-🌐 **Website:** [https://as-spark1.web.app](https://as-spark1.web.app)  
-📦 **Releases:** [https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases)
-
----
-
-## Downloads & Releases
-
-All packaged builds, games, and tools are published on the [GitHub Releases](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases) page and featured on [AS Spark](https://as-spark1.web.app).
-
-| Title | Category | Platform | Download |
-| :--- | :--- | :--- | :--- |
-| **The Last Alibi** | Game | Windows / Android | [Get Release](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases) |
+  <p>
+    <a href="https://web.app" target="_blank">
+      <img src="https://shields.io🌐_الموقع_الرسمي-AS_Spark-0078D4?style=for-the-badge" alt="AS Spark Website"/>
+    </a>
+    <a href="https://github.com">
+      <img src="https://shields.io📦_جميع_الإصدارات-Releases-2EA44F?style=for-the-badge" alt="All Releases"/>
+    </a>
+  </p>
+</div>
 
 ---
 
-## Developer & Copyright
+## 📱 التطبيقات المتاحة | Available Applications
 
-Created and maintained by **Ahmed Saad** for **AS Spark** ([https://as-spark1.web.app](https://as-spark1.web.app)).
+| التطبيق / App | الإصدار / Version | الوصف / Description | أندرويد (Android) | ويندوز (Windows) |
+| :--- | :---: | :--- | :---: | :---: |
+| **AS Spark App** | `v1.0.0` | التطبيق الرسمي للمنصة للوصول السريع لجميع الخدمات والألعاب. | [⬇️ تحميل APK](https://github.com) <br> *(~25 MB)* | [⬇️ تحميل EXE](https://github.com) <br> *(~45 MB)* |
+| **تطبيق 2 (قريباً)** | `Soon` | وصف مختصر لمميزات التطبيق الثاني ووظيفته. | ⏳ قريباً | ⏳ قريباً |
 
-Copyright © 2026 **Ahmed Saad (AS Spark)**. All rights reserved.
+---
+
+## 🎮 الألعاب المتاحة | Available Games
+
+| اللعبة / Game | التصنيف / Genre | الإصدار / Version | الوصف / Description | أندرويد (Android) | ويندوز (Windows) |
+| :--- | :---: | :---: | :--- | :---: | :---: |
+| **اسم اللعبة الأولى** | أكشن / مغامرات | `v1.0.0` | لعبة ممتعة برسومات عالية وتحديات مشوقة تناسب جميع الأعمار. | [⬇️ تحميل APK](https://github.com) <br> *(~60 MB)* | [⬇️ تحميل EXE](https://github.com) <br> *(~120 MB)* |
+| **لعبة 2 (قريباً)** | ألغاز / ذكاء | `Soon` | وصف مختصر للعبة القادمة. | ⏳ قريباً | ⏳ قريباً |
+
+---
+
+## 💻 متطلبات التشغيل | System Requirements
+
+لضمان عمل التطبيقات والألعاب بأفضل أداء، يُنصح بتوفر المواصفات التالية:
+
+* **لأجهزة الأندرويد (Android):**
+  * **نظام التشغيل:** Android 8.0 (Oreo) أو أحدث.
+  * **الذاكرة العشوائية (RAM):** 2 جيجابايت كحد أدنى (4 جيجابايت يُنصح به للألعاب).
+  * **المساحة التخزينية:** 200 ميجابايت مساحة فارغة على الأقل.
+* **لأجهزة الكمبيوتر (Windows):**
+  * **نظام التشغيل:** Windows 10 أو Windows 11 (نواة 64-bit).
+  * **المعالج (CPU):** Intel Core i3 أو ما يعادله.
+  * **الذاكرة العشوائية (RAM):** 4 جيجابايت كحد أدنى.
+
+---
+
+## 🛠️ دليل التثبيت وحل المشاكل | Installation Guide
+
+نظراً لأن التطبيقات تُحمل مباشرة خارج المتاجر الرسمية (Google Play / Microsoft Store)، قد تظهر لك رسائل أمان قياسية. اتبع الخطوات التالية للتثبيت بأمان:
+
+### 1️⃣ التثبيت على الأندرويد (Android APK)
+1. اضغط على رابط **تحميل APK** الخاص بالتطبيق أو اللعبة وانتظر اكتمال التنزيل.
+2. افتح الملف من شريط الإشعارات أو من تطبيق **مدير الملفات (Files)**.
+3. إذا ظهرت رسالة *"لأسباب أمنية، غير مسموح لهاتفك بتثبيت تطبيقات غير معروفة"*، اضغط على **الإعدادات (Settings)** ثم فعّل خيار **السماح من هذا المصدر (Allow from this source)**.
+4. ارجع للخلف واضغط على **تثبيت (Install)**، وبعد الانتهاء اضغط **فتح (Open)**.
+
+### 2️⃣ التثبيت على الويندوز (Windows EXE)
+1. اضغط على رابط **تحميل EXE** وانتظر انتهاء التحميل.
+2. شغّل الملف المحمل؛ في حال ظهور نافذة حماية زرقاء بعنوان **"Windows protected your PC"**:
+   * اضغط على كلمة **More info** (مزيد من المعلومات).
+   * سيظهر زر جديد في الأسفل باسم **Run anyway** (التشغيل على أي حال)، اضغط عليه.
+3. اتبع خطوات معالج التثبيت المعتادة حتى يكتمل، وستجد أيقونة البرنامج على سطح المكتب.
+
+---
+
+## 🐛 الإبلاغ عن المشاكل والاقتراحات | Support & Feedback
+
+واجهت مشكلة في التحميل أو التثبيت؟ أو لديك اقتراح للعبة جديدة؟
+* يمكنك فتح تذكرة جديدة في قسم **[Issues](https://github.com)** هنا على GitHub.
+* أو التواصل معنا مباشرة عبر موقعنا الرسمي **[AS Spark](https://web.app)**.
+
+---
+
+<div align="center">
+  <p>جميع الحقوق محفوظة © 2026 | تم التطوير بواسطة <strong>Ahmed Saad</strong> لصالح منصة <a href="https://web.app">AS Spark</a></p>
+</div>
