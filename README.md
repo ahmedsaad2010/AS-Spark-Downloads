@@ -1,35 +1,19 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<br>
+\<img src="Assets/as-spark-readme-header.png" width="100%" alt="AS Spark - Ahmed Saad">
 
-# <span style="color:#75D7FF">⚡</span> AS SPARK
+\<br>
 
-### AHMED SAAD
+\<a href="[https://as-spark1.web.app](https://as-spark1.web.app)"> \<img src="[https://img.shields.io/badge/🌐\_OFFICIAL_WEBSITE-Visit_AS_Spark-087F65?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-Visit_AS_Spark-087F65?style=for-the-badge\&labelColor=101820)" alt="Official Website"> \</a> \&nbsp;\&nbsp; \<a href="[https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases)"> \<img src="[https://img.shields.io/badge/📦\_RELEASES-Explore_Downloads-1769AA?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/📦_RELEASES-Explore_Downloads-1769AA?style=for-the-badge\&labelColor=101820)" alt="Releases"> \</a>
 
-**INDEPENDENT DEVELOPER**
+\<br>\<br>
 
-<br>
+**GAMES · APPLICATIONS · DIGITAL EXPERIENCES**
 
-<sub>GAMES&nbsp;&nbsp; · &nbsp;&nbsp;APPLICATIONS&nbsp;&nbsp; · &nbsp;&nbsp;TECHNOLOGY</sub>
+*من الفكرة إلى التجربة الرقمية.*
 
-<br><br>
+\<br>
 
-A world of ideas, creativity and digital experiences.
+\<sub>© 2026 AS SPARK · AHMED SAAD · ALL RIGHTS RESERVED\</sub>
 
-<br>
-
-[![Website](https://img.shields.io/badge/EXPLORE_WEBSITE-75D7FF?style=for-the-badge&logo=googlechrome&logoColor=101820)](https://as-spark1.web.app)
-&nbsp;
-[![Releases](https://img.shields.io/badge/EXPLORE_RELEASES-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases)
-
-<br><br>
-
-<sub>من الأفكار نصنع تجارب رقمية.</sub>
-
-<br>
-
----
-
-<sub>© 2026 AS SPARK · ALL RIGHTS RESERVED</sub>
-
-</div>
+\</div>
