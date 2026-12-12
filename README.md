@@ -1,80 +1,98 @@
-<div align="center">
-  <h1>🚀 AS Spark Downloads Center</h1>
-  <p><strong>المركز الرسمي لتحميل تطبيقات وألعاب منصة AS Spark للأندرويد والويندوز</strong></p>
-  <p>Official Hub for AS Spark Applications & Games (Android & Windows)</p>
+# ⚡ AS Spark
 
-  <p>
-    <a href="https://web.app" target="_blank">
-      <img src="https://shields.io🌐_الموقع_الرسمي-AS_Spark-0078D4?style=for-the-badge" alt="AS Spark Website"/>
-    </a>
-    <a href="https://github.com">
-      <img src="https://shields.io📦_جميع_الإصدارات-Releases-2EA44F?style=for-the-badge" alt="All Releases"/>
-    </a>
-  </p>
-</div>
+### Games. Apps. Ideas. Brought to Life.
+
+Welcome to **AS Spark**, a collection of digital products built with creativity, technology, and innovation.
+
+AS Spark is a development brand focused on creating games, applications, and digital experiences across multiple platforms.
+
+Our goal is to turn ideas into practical, enjoyable, and accessible digital products.
 
 ---
 
-## 📱 التطبيقات المتاحة | Available Applications
+## 🚀 What You'll Find Here
 
-| التطبيق / App | الإصدار / Version | الوصف / Description | أندرويد (Android) | ويندوز (Windows) |
-| :--- | :---: | :--- | :---: | :---: |
-| **AS Spark App** | `v1.0.0` | التطبيق الرسمي للمنصة للوصول السريع لجميع الخدمات والألعاب. | [⬇️ تحميل APK](https://github.com) <br> *(~25 MB)* | [⬇️ تحميل EXE](https://github.com) <br> *(~45 MB)* |
-| **تطبيق 2 (قريباً)** | `Soon` | وصف مختصر لمميزات التطبيق الثاني ووظيفته. | ⏳ قريباً | ⏳ قريباً |
+This repository serves as a central hub for projects developed under the AS Spark brand.
 
----
-
-## 🎮 الألعاب المتاحة | Available Games
-
-| اللعبة / Game | التصنيف / Genre | الإصدار / Version | الوصف / Description | أندرويد (Android) | ويندوز (Windows) |
-| :--- | :---: | :---: | :--- | :---: | :---: |
-| **اسم اللعبة الأولى** | أكشن / مغامرات | `v1.0.0` | لعبة ممتعة برسومات عالية وتحديات مشوقة تناسب جميع الأعمار. | [⬇️ تحميل APK](https://github.com) <br> *(~60 MB)* | [⬇️ تحميل EXE](https://github.com) <br> *(~120 MB)* |
-| **لعبة 2 (قريباً)** | ألغاز / ذكاء | `Soon` | وصف مختصر للعبة القادمة. | ⏳ قريباً | ⏳ قريباً |
+- 🎮 **Games** — Original games and interactive experiences.
+- 📱 **Mobile Applications** — Android and other mobile projects.
+- 💻 **Desktop Applications** — Software for Windows and Linux.
+- 🌐 **Web Projects** — Web applications and interactive experiences.
+- 🧪 **Experimental Projects** — New ideas, prototypes, and experiments.
 
 ---
 
-## 💻 متطلبات التشغيل | System Requirements
+## 🌟 Featured Projects
 
-لضمان عمل التطبيقات والألعاب بأفضل أداء، يُنصح بتوفر المواصفات التالية:
+| Project | Category | Status |
+|---|---|---|
+| THE LAST ALIBI | Detective Game | In Development |
+| More Projects | Coming Soon | Planned |
 
-* **لأجهزة الأندرويد (Android):**
-  * **نظام التشغيل:** Android 8.0 (Oreo) أو أحدث.
-  * **الذاكرة العشوائية (RAM):** 2 جيجابايت كحد أدنى (4 جيجابايت يُنصح به للألعاب).
-  * **المساحة التخزينية:** 200 ميجابايت مساحة فارغة على الأقل.
-* **لأجهزة الكمبيوتر (Windows):**
-  * **نظام التشغيل:** Windows 10 أو Windows 11 (نواة 64-bit).
-  * **المعالج (CPU):** Intel Core i3 أو ما يعادله.
-  * **الذاكرة العشوائية (RAM):** 4 جيجابايت كحد أدنى.
+*This section will be updated as new projects are released.*
 
 ---
 
-## 🛠️ دليل التثبيت وحل المشاكل | Installation Guide
+## 🛠️ Technologies
 
-نظراً لأن التطبيقات تُحمل مباشرة خارج المتاجر الرسمية (Google Play / Microsoft Store)، قد تظهر لك رسائل أمان قياسية. اتبع الخطوات التالية للتثبيت بأمان:
+Our projects may use different technologies depending on their requirements.
 
-### 1️⃣ التثبيت على الأندرويد (Android APK)
-1. اضغط على رابط **تحميل APK** الخاص بالتطبيق أو اللعبة وانتظر اكتمال التنزيل.
-2. افتح الملف من شريط الإشعارات أو من تطبيق **مدير الملفات (Files)**.
-3. إذا ظهرت رسالة *"لأسباب أمنية، غير مسموح لهاتفك بتثبيت تطبيقات غير معروفة"*، اضغط على **الإعدادات (Settings)** ثم فعّل خيار **السماح من هذا المصدر (Allow from this source)**.
-4. ارجع للخلف واضغط على **تثبيت (Install)**، وبعد الانتهاء اضغط **فتح (Open)**.
-
-### 2️⃣ التثبيت على الويندوز (Windows EXE)
-1. اضغط على رابط **تحميل EXE** وانتظر انتهاء التحميل.
-2. شغّل الملف المحمل؛ في حال ظهور نافذة حماية زرقاء بعنوان **"Windows protected your PC"**:
-   * اضغط على كلمة **More info** (مزيد من المعلومات).
-   * سيظهر زر جديد في الأسفل باسم **Run anyway** (التشغيل على أي حال)، اضغط عليه.
-3. اتبع خطوات معالج التثبيت المعتادة حتى يكتمل، وستجد أيقونة البرنامج على سطح المكتب.
+- Flutter & Dart
+- Firebase
+- HTML, CSS & JavaScript
+- Windows Development Tools
+- Other technologies and frameworks
 
 ---
 
-## 🐛 الإبلاغ عن المشاكل والاقتراحات | Support & Feedback
+## 📂 Repository Structure
 
-واجهت مشكلة في التحميل أو التثبيت؟ أو لديك اقتراح للعبة جديدة؟
-* يمكنك فتح تذكرة جديدة في قسم **[Issues](https://github.com)** هنا على GitHub.
-* أو التواصل معنا مباشرة عبر موقعنا الرسمي **[AS Spark](https://web.app)**.
+```text
+AS-Spark/
+│
+├── Games/
+│   ├── THE-LAST-ALIBI/
+│   └── ...
+│
+├── Applications/
+│   ├── ...
+│
+├── Web/
+│   └── ...
+│
+├── Assets/
+│
+└── README.md
+```
 
 ---
 
-<div align="center">
-  <p>جميع الحقوق محفوظة © 2026 | تم التطوير بواسطة <strong>Ahmed Saad</strong> لصالح منصة <a href="https://web.app">AS Spark</a></p>
-</div>
+## 🌐 Official Website
+
+Discover our projects, explore available downloads, and stay updated through our official website:
+
+**[AS Spark](https://as-spark1.web.app)**
+
+---
+
+## 📢 Updates
+
+New projects, improvements, and releases will be announced through the AS Spark website and this repository.
+
+---
+
+## 📜 License
+
+Licensing information may vary between projects.
+
+Please check the individual project directory for its applicable license and usage terms.
+
+---
+
+<p align="center">
+  <b>⚡ AS Spark</b>
+  <br>
+  Creating. Building. Innovating.
+  <br><br>
+  <i>Every great idea starts with a spark.</i>
+</p>
