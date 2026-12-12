@@ -1,27 +1,35 @@
  <div align="center">
 
-# ⚡ AS SPARK
+<br>
 
-### Ahmed Saad
+# <span style="color:#75D7FF">⚡</span> AS SPARK
 
-**Games & Applications**
+### AHMED SAAD
 
-الألعاب والتطبيقات الرقمية
+**INDEPENDENT DEVELOPER**
 
 <br>
 
-<a href="https://as-spark1.web.app">
-  <img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-Visit_Now-238636?style=for-the-badge" alt="Official Website">
-</a>
-
-&nbsp;
-
-<a href="https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases">
-  <img src="https://img.shields.io/badge/📦_EXPLORE_RELEASES-Download-2675C9?style=for-the-badge" alt="Releases">
-</a>
+<sub>GAMES&nbsp;&nbsp; · &nbsp;&nbsp;APPLICATIONS&nbsp;&nbsp; · &nbsp;&nbsp;TECHNOLOGY</sub>
 
 <br><br>
 
-<sub>© AS Spark · All Rights Reserved</sub>
+A world of ideas, creativity and digital experiences.
+
+<br>
+
+[![Website](https://img.shields.io/badge/EXPLORE_WEBSITE-75D7FF?style=for-the-badge&logo=googlechrome&logoColor=101820)](https://as-spark1.web.app)
+&nbsp;
+[![Releases](https://img.shields.io/badge/EXPLORE_RELEASES-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedsaad2010/AS-Spark-Downloads/releases)
+
+<br><br>
+
+<sub>من الأفكار نصنع تجارب رقمية.</sub>
+
+<br>
+
+---
+
+<sub>© 2026 AS SPARK · ALL RIGHTS RESERVED</sub>
 
 </div>
